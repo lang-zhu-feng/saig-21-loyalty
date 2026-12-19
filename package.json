@@ -1,0 +1,11 @@
+{
+  "name": "taoxianju-loyalty",
+  "private": true,
+  "version": "3.0.0",
+  "scripts": {
+    "test": "node test.cjs && node 角色操作复测.cjs && node 实用改进复测.cjs && node 独立工程复测.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

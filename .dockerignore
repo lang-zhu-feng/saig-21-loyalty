@@ -1,0 +1,14 @@
+*
+!Dockerfile
+!settings.py
+!base.py
+!server.py
+!membership.py
+!launch.py
+!index.html
+!core.js
+!membership.js
+!location.js
+!cashier.js
+!app.js
+!style.css
